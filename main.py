@@ -26,3 +26,4 @@ while True:
     print(result)
 
     memory.add("assistant", str(result))
+    memory.add("assistant", "我已提取订单信息")
